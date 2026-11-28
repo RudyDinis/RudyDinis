@@ -1,5 +1,5 @@
 # 💫 About Me:
-🇫🇷 Hi there! I'm a french math and computer science student.<br>💻 I work with HTML, CSS, JavaScript, PHP, Python, and SQL.<br>🖥️ I'm comfortable with Windows, Debian, and Kali Linux.<br>📱 Currently, I'm working on a mobile application.
+🇫🇷 Hi there! I'm a french math and computer science student.<br>💻 I work with HTML, CSS, JavaScript, PHP, Python, and SQL.<br>🖥️ I'm comfortable with Windows, Debian, and Kali Linux.<br>
 
 
 # 💻 Tech Stack:
